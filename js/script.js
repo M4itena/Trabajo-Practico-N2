@@ -13,9 +13,7 @@ if (botonLateral && navegador) {
 
 // FAVORITOS
 
-const enlaceActual = document.querySelector(
-    "#navegador .nav-link.active"
-);
+const enlaceActual = document.querySelector("#navegador .nav-link.active");
 const listaFavoritos = document.querySelector("#listaFavoritos");
 const mensajeVacio = document.querySelector("#favoritosVacios");
 const botonFavorito = document.querySelector("#botonFavorito");

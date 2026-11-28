@@ -109,7 +109,6 @@ body {
 
 .temaGuts h2.introduccion {
   color: #141011;
-  text-shadow: none;
 }
 
 /* TEMA INLOVE */
@@ -119,6 +118,7 @@ body {
 .temaInlove .contenidoPrincipal {
   background-color: #a2cbd8;
   color: #203461;
+  border-color: #4c7f99;
 }
 
 .temaInlove .encabezado,
