@@ -639,6 +639,14 @@ main button.botonEstrella:hover {
   background-color: #8F69D6;
 }
 
+.encabezado .navbar {
+  display: none;
+}
+
+.encabezado .navbar.menuAbierto {
+  display: block;
+}
+
 #navegador {
   display: none;
   width: 100%;
@@ -748,6 +756,7 @@ header .navbar,
   }
 
   .encabezado .navbar {
+    display: block;
     width: 58%;
     margin-left: auto;
   }

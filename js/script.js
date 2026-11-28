@@ -3,10 +3,12 @@
 
 const botonLateral = document.querySelector("#botonLateral");
 const navegador = document.querySelector("#navegador");
+const contenedorNavegador = document.querySelector(".encabezado .navbar");
 
-if (botonLateral && navegador) {
+if (botonLateral && navegador && contenedorNavegador) {
     botonLateral.addEventListener("click", () => {
         const menuAbierto = navegador.classList.toggle("menuAbierto");
+        contenedorNavegador.classList.toggle("menuAbierto", menuAbierto);
         botonLateral.textContent = menuAbierto ? "✕ Cerrar menú" : "☰ Menú";
     });
 }
