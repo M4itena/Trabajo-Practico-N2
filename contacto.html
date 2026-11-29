@@ -1,206 +1,318 @@
 <!DOCTYPE html>
 <html lang="es">
-<!--HEAD-->
+    <!--HEAD-->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contactanos</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
-    <link href="css/estilos.css" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Rokkitt:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-</head>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Contactanos</title>
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet"
+                integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+            <link href="css/estilos.css" rel="stylesheet">
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link
+                href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Rokkitt:ital,wght@0,100..900;1,100..900&display=swap"
+                rel="stylesheet">
+        </head>
 
-<!--BODY-->
+        <!--BODY-->
 
-<body>
-    <div id="contenedor">
+        <body>
+            <div id="contenedor">
 
-        <!--HEADER, NAV Y FAVORITOS-->
+                <!--HEADER, NAV Y FAVORITOS-->
 
-        <header class="encabezado">
-            <div class="columna">
-                <h1>Mundo Livie</h1>
-                <p>¡Toda la información sobre tu artista favorito/a en un solo lugar!</p>
+            <header class="encabezado">
+                <div class="columna">
+                    <h1>Mundo Livie</h1>
+                    <p>¡Toda la información sobre tu artista favorito/a en un solo lugar!</p>
 
-                <!--FAVORITOS-->
+                        <!--FAVORITOS-->
 
-                <section class="favoritos">
-                    <h2>Mis favoritos</h2>
-                    <ul id="listaFavoritos">
-                        <li hidden>
-                            <a href="index.html">Inicio</a>
-                            <button class="botonQuitarFavorito" type="button"
-                                title="Quitar de favoritos">Quitar</button>
-                        </li>
-                        <li hidden>
-                            <a href="noticias.html">Noticias</a>
-                            <button class="botonQuitarFavorito" type="button"
-                                title="Quitar de favoritos">Quitar</button>
-                        </li>
-                        <li hidden>
-                            <a href="historia.html">Historia</a>
-                            <button class="botonQuitarFavorito" type="button"
-                                title="Quitar de favoritos">Quitar</button>
-                        </li>
-                        <li hidden>
-                            <a href="estetica.html">Estilo</a>
-                            <button class="botonQuitarFavorito" type="button"
-                                title="Quitar de favoritos">Quitar</button>
-                        </li>
-                        <li hidden>
-                            <a href="prensa.html">Imagen pública</a>
-                            <button class="botonQuitarFavorito" type="button"
-                                title="Quitar de favoritos">Quitar</button>
-                        </li>
-                        <li hidden>
-                            <a href="proyectos.html">Proyectos</a>
-                            <button class="botonQuitarFavorito" type="button"
-                                title="Quitar de favoritos">Quitar</button>
-                        </li>
-                        <li hidden>
-                            <a href="discografia.html">Discografía</a>
-                            <button class="botonQuitarFavorito" type="button"
-                                title="Quitar de favoritos">Quitar</button>
-                        </li>
-                        <li hidden>
-                            <a href="contacto.html">Contacto</a>
-                            <button class="botonQuitarFavorito" type="button"
-                                title="Quitar de favoritos">Quitar</button>
-                        </li>
-                        <li hidden>
-                            <a href="creditos.html">Créditos</a>
-                            <button class="botonQuitarFavorito" type="button"
-                                title="Quitar de favoritos">Quitar</button>
-                        </li>
-                    </ul>
-                    <p id="favoritosVacios">Tu lista de favoritos está vacía!</p>
-                </section>
-            </div>
-
-            <!--NAVEGADOR-->
-
-            <button id="botonLateral" type="button">☰ Menú</button>
-            <nav class="navbar">
-                <ul id="navegador">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
-                    <li class="nav-item grupoNav">
-                        <span class="tituloGrupo">Conociendo a Olivia</span>
-                        <ul class="enlacesGrupo">
-                            <li><a class="nav-link" href="historia.html">Historia</a></li>
-                            <li><a class="nav-link" href="estetica.html">Estilo</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item grupoNav">
-                        <span class="tituloGrupo">Música y proyectos</span>
-                        <ul class="enlacesGrupo">
-                            <li><a class="nav-link" href="discografia.html">Discografía</a></li>
-                            <li><a class="nav-link" href="proyectos.html">Proyectos</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item grupoNav grupoImpacto">
-                        <span class="tituloGrupo">Su impacto</span>
-                        <ul class="enlacesGrupo">
-                            <li><a class="nav-link" href="noticias.html">Noticias</a></li>
-                            <li><a class="nav-link" href="prensa.html">Imagen pública</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
-                    <li class="nav-item"><a class="nav-link" href="creditos.html">Créditos</a></li>
-                </ul>
-            </nav>
-        </header>
-
-        <!--MAIN-->
-
-        <main class="contenidoPrincipal">
-            <button id="botonFavorito" class="botonEstrella" type="button" title="Agregar a favoritos">☆</button>
-            <h2 class="introduccion tituloVioleta">¿Querés estar al día con nuestras publicaciones?</h2>
-            <p class="introduccion tituloVioleta">Suscribite a nuestro newsletter y no te pierdas nada. ¡Unite a los más
-                de
-                <strong>5,000 miembros</strong> que ya están al tanto de las últimas novedades!</p>
-
-            <!--SECCION MEMBRESÍA-->
-
-            <section class="seccionTarjetas">
-                <article class="tarjetaSeccion">
-                    <span class="etiquetaSeccion">Comunidad · Newsletter</span>
-                    <h3 class="tituloMain">¿Qué ofrece nuestra membresía?</h3>
-                    <p>¡Bienvenidx a la página de contacto! Acá podés suscribirte a nuestro <strong>Newsletter</strong>
-                        donde recibirás mails con lo último de Olivia. Dentro de nuestro newsletter se encuentra el
-                        siguiente contenido:</p>
-                    <ul class="listaBeneficios">
-                        <li>Las últimas noticias sobre nuevos <strong>lanzamientos musicales</strong>.</li>
-                        <li>Fechas de los próximos shows del <em>Unraveled Tour</em>.</li>
-                        <li>Lanzamientos de nuevo <strong>merch</strong>.</li>
-                        <li>Un adelanto <strong>exclusivo</strong> sobre nuestros nuevos artículos.</li>
-                        <li>Contenido detrás de escena de videoclips, sesiones de <strong>fotos y grabaciones</strong>.</li>
-                        <li><strong>Descuentos y promociones</strong> especiales para suscriptores.</li>
-                        <li><strong>Sorteos exclusivos y oportunidades</strong> para ganar premios.</li>
-                        <li>Playlists y recomendaciones musicales de Olivia.</li>
-                        <li><strong>Curiosidades, entrevistas y novedades</strong> sobre sus próximos proyectos.</li>
-                        <li>Avisos de las <strong>próximas actualizaciones</strong> que recibirá la página.</li>
-                    </ul>
-                </article>
-            </section>
-
-            <!--FORMULARIO-->
-
-            <section class="formulario">
-                <h3 class="tituloMain">¿Te interesa? Suscribite a nuestro newsletter</h3>
-                <p>Dejanos tus datos y elegí qué novedades querés recibir. Podés darte de baja cuando quieras.</p>
-                <form action="#" method="post">
-                    <fieldset>
-                        <legend>Tus datos</legend>
-                        <label for="nombre">Nombre (opcional)</label>
-                        <input type="text" id="nombre" name="nombre" placeholder="Escribí tu nombre">
-
-                        <label for="email">Correo electrónico</label>
-                        <input type="email" id="email" name="email" placeholder="tuNombre@ejemplo.com" required>
-                    </fieldset>
-                    <fieldset class="separadorFieldset">
-                        <legend>¿Qué contenido querés recibir?</legend>
-                        <div class="opcionFormulario">
-                            <input type="checkbox" id="novedades" name="novedades" value="novedades">
-                            <label for="novedades">Novedades y publicaciones de Olivia.</label>
-                        </div>
-                        <div class="opcionFormulario">
-                            <input type="checkbox" id="lanzamientos" name="lanzamientos" value="lanzamientos">
-                            <label for="lanzamientos">Nuevos lanzamientos musicales.</label>
-                        </div>
-                        <div class="opcionFormulario">
-                            <input type="checkbox" id="fechasMerch" name="fechasMerch" value="fechasMerch">
-                            <label for="fechasMerch">Fechas del Tour y nuevos lanzamientos de merch.</label>
-                        </div>
-                        <div class="opcionFormulario">
-                            <input type="checkbox" id="sorteos" name="sorteos" value="sorteos">
-                            <label for="sorteos">Sorteos, playlists y curiosidades exclusivas para miembros del
-                                newsletter.</label>
-                        </div>
-                    </fieldset>
-                    <fieldset class="separadorFieldset">
-                        <legend>Consentimiento</legend>
-                        <p>Al enviar este formulario, acepto recibir novedades y publicaciones de <strong>Mundo Livie</strong>
-                            a mi correo electrónico. Entiendo que puedo darme de baja en cualquier momento.</p>
-                        <div class="opcionFormulario">
-                            <input type="checkbox" id="consentimiento" name="consentimiento" value="acepto" required>
-                            <label for="consentimiento">Acepto recibir novedades por correo electrónico</label>
-                        </div>
-                    </fieldset>
-                    <div class="accionesFormulario">
-                        <button type="submit">Suscribirme</button>
-                        <button type="reset">Reiniciar</button>
+                        <section class="favoritos">
+                            <h2>Mis favoritos</h2>
+                            <ul id="listaFavoritos">
+                                <li hidden>
+                                    <a href="index.html">Inicio</a>
+                                    <button class="botonQuitarFavorito" type="button"
+                                        title="Quitar de favoritos">Quitar</button>
+                                </li>
+                                <li hidden>
+                                    <a href="noticias.html">Noticias</a>
+                                    <button class="botonQuitarFavorito" type="button"
+                                        title="Quitar de favoritos">Quitar</button>
+                                </li>
+                                <li hidden>
+                                    <a href="historia.html">Historia</a>
+                                    <button class="botonQuitarFavorito" type="button"
+                                        title="Quitar de favoritos">Quitar</button>
+                                </li>
+                                <li hidden>
+                                    <a href="estetica.html">Estilo</a>
+                                    <button class="botonQuitarFavorito" type="button"
+                                        title="Quitar de favoritos">Quitar</button>
+                                </li>
+                                <li hidden>
+                                    <a href="prensa.html">Imagen pública</a>
+                                    <button class="botonQuitarFavorito" type="button"
+                                        title="Quitar de favoritos">Quitar</button>
+                                </li>
+                                <li hidden>
+                                    <a href="proyectos.html">Proyectos</a>
+                                    <button class="botonQuitarFavorito" type="button"
+                                        title="Quitar de favoritos">Quitar</button>
+                                </li>
+                                <li hidden>
+                                    <a href="discografia.html">Discografía</a>
+                                    <button class="botonQuitarFavorito" type="button"
+                                        title="Quitar de favoritos">Quitar</button>
+                                </li>
+                                <li hidden>
+                                    <a href="contacto.html">Contacto</a>
+                                    <button class="botonQuitarFavorito" type="button"
+                                        title="Quitar de favoritos">Quitar</button>
+                                </li>
+                                <li hidden>
+                                    <a href="creditos.html">Créditos</a>
+                                    <button class="botonQuitarFavorito" type="button"
+                                        title="Quitar de favoritos">Quitar</button>
+                                </li>
+                            </ul>
+                            <p id="favoritosVacios">Tu lista de favoritos está vacía!</p>
+                        </section>
                     </div>
-                </form>
-            </section>
 
-            <!--FOOTER-->
+                    <!--NAVEGADOR-->
+
+                    <button id="botonLateral" type="button">☰ Menú</button>
+                    <nav class="navbar">
+                        <ul id="navegador">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                            <li class="nav-item grupoNav">
+                                <span class="tituloGrupo">Conociendo a Olivia</span>
+                                <ul class="enlacesGrupo">
+                                    <li><a class="nav-link" href="historia.html">Historia</a></li>
+                                    <li><a class="nav-link" href="estetica.html">Estilo</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item grupoNav">
+                                <span class="tituloGrupo">Música y proyectos</span>
+                                <ul class="enlacesGrupo">
+                                    <li><a class="nav-link" href="discografia.html">Discografía</a></li>
+                                    <li><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item grupoNav grupoImpacto">
+                                <span class="tituloGrupo">Su impacto</span>
+                                <ul class="enlacesGrupo">
+                                    <li><a class="nav-link" href="noticias.html">Noticias</a></li>
+                                    <li><a class="nav-link" href="prensa.html">Imagen pública</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+                            <li class="nav-item"><a class="nav-link" href="creditos.html">Créditos</a></li>
+                        </ul>
+                    </nav>
+                </header>
+
+                <!--MAIN-->
+
+                <main class="contenidoPrincipal">
+                    <button id="botonFavorito" class="botonEstrella" type="button" title="Agregar a favoritos">☆</button>
+                    <h2 class="introduccion">¿Querés estar al día con nuestras publicaciones?</h2>
+                    <p class="introduccion">Suscribite a nuestro newsletter y no te pierdas nada ¡Unite a los más de 5,000 miembros que ya están al tanto de las últimas novedades!</p>
+
+                    <!--SECCION-->
+
+                    <section class="introduccion">
+                        <article>
+                            <h2 class="centrado">Qué ofrece nuestra membresía?</h2>
+                            <p>¡Bienvenidx a la pagian de contacto! Aqui puedes suscribirte a nuestro <strong>Newsletter</strong> donde recibiras mails con lo ultimo de Olivia. Dentro de nuestro Newsletter se encuentra el siguiente contenido:</p>
+                            <ul>
+                                <li>Recibe las ultimas noticias sobre nuevos <strong>lanzamientos musicales</strong>.</li>
+                                <li>Fechas de los proximos shows de <strong>Unravel Tour</strong>.</li>
+                                <li>Lanzamientos de nuevo <strong>merch</strong>.</li>
+                                <li>Un adelanto <strong>exlusivo</strong> sobre nuestros nuevos articulos.</li>
+                                <li>Contenido detrás de escena de videoclips, sesiones de <strong>fotos y grabaciones</strong>.</li>
+                                <li><strong>Descuentos y promociones</strong> especiales para suscriptores.</li>
+                                <li><strong>Sorteos exclusivos y oportunidades</strong> para ganar premios.</li>
+                                <li>Playlists y recomendaciones musicales de Olivia.</li>
+                                <li><strong>Curiosidades, entrevistas y novedades</strong> sobre sus próximos proyectos.</li>
+                                <li>Te enviarios las <strong>proximas actualizaciones</strong> que recibira la pagina.</li>
+                            </ul>
+                        </article>
+                    </section>
+
+                    <!--FORMULARIO-->
+
+                    <section class="formulario">
+                        <h3 class="tituloMain">¿Te interesa? Suscribite a nuestro newsletter</h3>
+                        <p>Dejanos tus datos y elegí qué novedades querés recibir. Podés darte de baja cuando quieras.</p>
+                        <form action="#" method="post">
+                            <fieldset>
+                                <legend>Tus datos</legend>
+                                <label for="nombre">Nombre (opcional)</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="escribe tu nombre">
+
+                                <label for="email">Correo electrónico</label>
+                                <input type="email" id="email" name="email" placeholder="tuNombre@ejemplo.com" required>
+                            </fieldset>
+                            <fieldset class="separadorFieldset">
+                                <legend>¿Qué contenido querés recibir?</legend>
+                                <div class="opcionFormulario">
+                                    <input type="checkbox" id="novedades" name="novedades" value="novedades">
+                                    <label for="novedades">Novedades y publicaciones de Olivia.</label>
+                                </div>
+                                <div class="opcionFormulario">
+                                    <input type="checkbox" id="lanzamientos" name="lanzamientos" value="lanzamientos">
+                                    <label for="lanzamientos">Nuevos lanzamientos musicales.</label>
+                                </div>
+                                <div class="opcionFormulario">
+                                    <input type="checkbox" id="fechasMerch" name="fechasMerch" value="fechasMerch">
+                                    <label for="fechasMerch">Fechas del Tour y nuevo lanzamientos de merch.</label>
+                                </div>
+                                <div class="opcionFormulario">
+                                    <input type="checkbox" id="sorteos" name="sorteos" value="sorteos">
+                                    <label for="sorteos">Sorteos, playlists y curiosidades de las entrevistas exclusivos para los miembros del Newsletter.</label>
+                                </div>
+                            </fieldset>
+                            <fieldset class="separadorFieldset">
+                                <legend>Consentimiento</legend>
+                                <p>Al enviar este formulario, acepto recibir novedades y publicaciones de Mundo Livie a mi
+                                    correo electrónico. Entiendo que puedo darme de baja en cualquier momento.</p>
+                                <input type="checkbox" id="consentimiento" name="consentimiento" value="acepto" required>
+                                <label for="consentimiento">Acepto recibir novedades por correo electrónico</label>
+                            </fieldset>
+                            <div class="accionesFormulario">
+                                <button type="submit">Suscribirme</button>
+                                <button type="reset">Reiniciar</button>
+                            </div>
+                        </form>
+                    </section>
+
+                    <!--FOOTER-->
+
+                    <footer class="piePagina">
+                        <div class="redesSociales">
+                            <i class="bi bi-twitter-x"></i>
+                            <i class="bi bi-instagram"></i>
+                            <i class="bi bi-youtube"></i>
+                            <i class="bi bi-spotify"></i>
+                        </div>
+                        <address>Mail: <a href="mailto:mundoLivie@gmail.com">mundoLivie@gmail.com</a></address>
+                    </footer>
+                </main>
+            </div>
+            </div>
+            <script src="js/script.js"></script>
+        </body>
+                        </li>
+                        <li class="nav-item grupoNav">
+                            <span class="tituloGrupo">Música y proyectos</span>
+                            <ul class="enlacesGrupo">
+                                <li><a class="nav-link" href="discografia.html">Discografía</a></li>
+                                <li><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item grupoNav grupoImpacto">
+                            <span class="tituloGrupo">Su impacto</span>
+                            <ul class="enlacesGrupo">
+                                <li><a class="nav-link" href="noticias.html">Noticias</a></li>
+                                <li><a class="nav-link" href="prensa.html">Imagen pública</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="creditos.html">Créditos</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <!--MAIN-->
+
+            <main class="contenidoPrincipal">
+                <button id="botonFavorito" class="botonEstrella" type="button" title="Agregar a favoritos">☆</button>
+                <h2 class="introduccion tituloVioleta">¿Querés estar al día con nuestras publicaciones?</h2>
+                <p class="introduccion tituloVioleta">Suscribite a nuestro newsletter y no te pierdas nada. ¡Unite a los más
+                    de
+                    <strong>5,000 miembros</strong> que ya están al tanto de las últimas novedades!</p>
+
+                <!--SECCION MEMBRESÍA-->
+
+                <section class="seccionTarjetas">
+                    <article class="tarjetaSeccion">
+                        <span class="etiquetaSeccion">Comunidad · Newsletter</span>
+                        <h3 class="tituloMain">¿Qué ofrece nuestra membresía?</h3>
+                        <p>¡Bienvenidx a la página de contacto! Acá podés suscribirte a nuestro <strong>Newsletter</strong>
+                            donde recibirás mails con lo último de Olivia. Dentro de nuestro newsletter se encuentra el
+                            siguiente contenido:</p>
+                        <ul class="listaBeneficios">
+                            <li>Las últimas noticias sobre nuevos <strong>lanzamientos musicales</strong>.</li>
+                            <li>Fechas de los próximos shows del <em>Unraveled Tour</em>.</li>
+                            <li>Lanzamientos de nuevo <strong>merch</strong>.</li>
+                            <li>Un adelanto <strong>exclusivo</strong> sobre nuestros nuevos artículos.</li>
+                            <li>Contenido detrás de escena de videoclips, sesiones de <strong>fotos y grabaciones</strong>.</li>
+                            <li><strong>Descuentos y promociones</strong> especiales para suscriptores.</li>
+                            <li><strong>Sorteos exclusivos y oportunidades</strong> para ganar premios.</li>
+                            <li>Playlists y recomendaciones musicales de Olivia.</li>
+                            <li><strong>Curiosidades, entrevistas y novedades</strong> sobre sus próximos proyectos.</li>
+                            <li>Avisos de las <strong>próximas actualizaciones</strong> que recibirá la página.</li>
+                        </ul>
+                    </article>
+                </section>
+
+                <!--FORMULARIO-->
+
+                <section class="formulario">
+                    <h3 class="tituloMain">¿Te interesa? Suscribite a nuestro newsletter</h3>
+                    <p>Dejanos tus datos y elegí qué novedades querés recibir. Podés darte de baja cuando quieras.</p>
+                    <form action="#" method="post">
+                        <fieldset>
+                            <legend>Tus datos</legend>
+                            <label for="nombre">Nombre (opcional)</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Escribí tu nombre">
+
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" placeholder="tuNombre@ejemplo.com" required>
+                        </fieldset>
+                        <fieldset class="separadorFieldset">
+                            <legend>¿Qué contenido querés recibir?</legend>
+                            <div class="opcionFormulario">
+                                <input type="checkbox" id="novedades" name="novedades" value="novedades">
+                                <label for="novedades">Novedades y publicaciones de Olivia.</label>
+                            </div>
+                            <div class="opcionFormulario">
+                                <input type="checkbox" id="lanzamientos" name="lanzamientos" value="lanzamientos">
+                                <label for="lanzamientos">Nuevos lanzamientos musicales.</label>
+                            </div>
+                            <div class="opcionFormulario">
+                                <input type="checkbox" id="fechasMerch" name="fechasMerch" value="fechasMerch">
+                                <label for="fechasMerch">Fechas del Tour y nuevos lanzamientos de merch.</label>
+                            </div>
+                            <div class="opcionFormulario">
+                                <input type="checkbox" id="sorteos" name="sorteos" value="sorteos">
+                                <label for="sorteos">Sorteos, playlists y curiosidades exclusivas para miembros del
+                                    newsletter.</label>
+                            </div>
+                        </fieldset>
+                        <fieldset class="separadorFieldset">
+                            <legend>Consentimiento</legend>
+                            <p>Al enviar este formulario, acepto recibir novedades y publicaciones de <strong>Mundo Livie</strong>
+                                a mi correo electrónico. Entiendo que puedo darme de baja en cualquier momento.</p>
+                            <div class="opcionFormulario">
+                                <input type="checkbox" id="consentimiento" name="consentimiento" value="acepto" required>
+                                <label for="consentimiento">Acepto recibir novedades por correo electrónico</label>
+                            </div>
+                        </fieldset>
+                        <div class="accionesFormulario">
+                            <button type="submit">Suscribirme</button>
+                            <button type="reset">Reiniciar</button>
+                        </div>
+                    </form>
+                </section>
+
+                <!--FOOTER-->
 
             <footer class="piePagina">
                 <div class="redesSociales">
@@ -209,13 +321,11 @@
                     <i class="bi bi-youtube"></i>
                     <i class="bi bi-spotify"></i>
                 </div>
-                <address>
-                    <p>Mail: <a href="mailto:mundoLivie@gmail.com">mundoLivie@gmail.com</a></p>
-                </address>
+                <address>Mail: <a href="mailto:mundoLivie@gmail.com">mundoLivie@gmail.com</a></address>
             </footer>
-        </main>
-    </div>
-    <script src="js/script.js"></script>
-</body>
+            </main>
+        </div>
+        <script src="js/script.js"></script>
+    </body>
 
 </html>

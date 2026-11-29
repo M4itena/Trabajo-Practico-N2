@@ -662,12 +662,12 @@ main p {
 
 .video iframe {
   display: block;
-  width: 50%;
-  height: 60%;
-  border: 0.5rem #491E70 solid;
+  margin: 0 auto;
+  border-radius: 1rem;
 }
 
 .video p {
+  font-size: 0.5rem;
   text-align: center;
 }
 
