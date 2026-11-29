@@ -68,7 +68,7 @@ body {
 .temaGuts .encabezado .columna,
 .temaGuts .piePagina {
   background-color: #16184b;
-  color: #0c0730;
+  color: #e7f0f2;
   border-color: #59548e;
 }
 
@@ -82,6 +82,7 @@ body {
 .temaGuts #listaFavoritos .botonQuitarFavorito,
 .temaGuts .botonEstrella {
   background-color: #940f26;
+  color: #141011;
   border-color: #36070b;
 }
 
@@ -108,7 +109,7 @@ body {
 }
 
 .temaGuts h2.introduccion {
-  color: #141011;
+  color: #e7f0f2;
 }
 
 /* TEMA INLOVE */
@@ -418,6 +419,10 @@ main p {
   color: #12051f;
 }
 
+.temaGuts .contenidoPrincipal p {
+  color: #e7f0f2;
+}
+
 .contenidoPrincipal {
   margin-top: 1rem;
   padding: 1rem;
@@ -437,6 +442,25 @@ main p {
 #membresia a:hover {
   color: #b4208f;
   text-decoration: underline;
+}
+
+/* VIDEO */
+
+.video {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.video iframe {
+  display: block;
+  width: 50%;
+  height: 60%;
+  border: 0.5rem #491E70 solid;
+}
+
+.video p {
+  text-align: center;
 }
 
 /* FORMULARIO */
