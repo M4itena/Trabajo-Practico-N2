@@ -13,6 +13,9 @@ body {
   background-color: #F6F1E9;
   color: blueviolet;
 }
+#contenedor p{
+  margin: 3%;
+}
 
 .columnas {
   display: flex;
