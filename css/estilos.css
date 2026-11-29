@@ -388,16 +388,32 @@ body {
   opacity: 1;
 }
 
-/* SECCIÓN ESTILO Y TARJETAS */
+/* SECCIONES Y TARJETAS COMPARTIDAS */
 
-.seccionEstilo {
+.seccionTarjetas,
+.seccionInicio,
+.seccionHistoria,
+.seccionEstilo,
+.seccionPrensa,
+.seccionProyectos,
+.seccionNoticias {
   display: flex;
   flex-direction: column;
   gap: 1.75rem;
   margin-top: 1.5rem;
 }
 
-.tarjetaEstilo {
+.seccionProyectos {
+  gap: 0.5rem;
+}
+
+.tarjetaSeccion,
+.tarjetaInicio,
+.tarjetaHistoria,
+.tarjetaEstilo,
+.tarjetaPrensa,
+.tarjetaProyecto,
+.tarjetaNoticia {
   background-color: rgba(241, 229, 239, 0.82);
   border: 0.175rem solid #6e2f76;
   border-radius: 1.25rem;
@@ -408,21 +424,75 @@ body {
   align-items: flex-start;
 }
 
-.temaGuts .tarjetaEstilo {
+.tarjetaProyecto {
   background-color: rgba(22, 24, 75, 0.72);
   border-color: #59548e;
   color: #e7f0f2;
   box-shadow: 0.25rem 0.25rem 0 #59548e;
 }
 
-.temaInlove .tarjetaEstilo {
+.tarjetaNoticia {
+  background-color: rgba(243, 233, 221, 0.75);
+  border-color: #4c7f99;
+  box-shadow: 0.25rem 0.25rem 0 #4c7f99;
+}
+
+.temaSour .tarjetaProyecto,
+.temaSour .tarjetaNoticia {
+  background-color: rgba(241, 229, 239, 0.8);
+  border-color: #003a95;
+  color: #141011;
+  box-shadow: 0.25rem 0.25rem 0 #003a95;
+}
+
+.temaSour .tarjetaNoticia {
+  background-color: #f1e5ef;
+}
+
+.temaGuts .tarjetaSeccion,
+.temaGuts .tarjetaInicio,
+.temaGuts .tarjetaHistoria,
+.temaGuts .tarjetaEstilo,
+.temaGuts .tarjetaPrensa,
+.temaGuts .tarjetaNoticia {
+  background-color: rgba(22, 24, 75, 0.72);
+  border-color: #59548e;
+  color: #e7f0f2;
+  box-shadow: 0.25rem 0.25rem 0 #59548e;
+}
+
+.temaGuts .tarjetaNoticia {
+  background-color: #16184b;
+}
+
+.temaInlove .tarjetaSeccion,
+.temaInlove .tarjetaInicio,
+.temaInlove .tarjetaHistoria,
+.temaInlove .tarjetaEstilo,
+.temaInlove .tarjetaPrensa,
+.temaInlove .tarjetaProyecto,
+.temaInlove .tarjetaNoticia {
   background-color: rgba(243, 233, 221, 0.82);
   border-color: #4c7f99;
   color: #203461;
   box-shadow: 0.25rem 0.25rem 0 #4c7f99;
 }
 
-.etiquetaEstilo {
+.temaInlove .tarjetaProyecto {
+  background-color: rgba(243, 233, 221, 0.8);
+}
+
+.temaInlove .tarjetaNoticia {
+  background-color: #f3e9dd;
+}
+
+.etiquetaSeccion,
+.etiquetaInicio,
+.etiquetaHistoria,
+.etiquetaEstilo,
+.etiquetaPrensa,
+.etiquetaProyecto,
+.etiquetaNoticia {
   display: inline-block;
   font-family: "Barlow", sans-serif;
   font-size: 0.85rem;
@@ -437,154 +507,56 @@ body {
   margin-bottom: 0.5rem;
 }
 
-.temaGuts .etiquetaEstilo {
+.etiquetaProyecto {
   background-color: #940f26;
   color: #f1e5ef;
   border-color: #36070b;
-}
-
-.temaInlove .etiquetaEstilo {
-  background-color: #fbb9a9;
-  color: #87321e;
-  border-color: #87321e;
-}
-
-.tarjetaEstilo .tituloMain {
-  margin: 0.5rem 0 1rem 0;
-  text-align: left;
-}
-
-/* SECCIÓN PROYECTOS Y TARJETAS */
-
-.seccionProyectos {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  margin-top: 1.5rem;
-}
-
-.tarjetaProyecto {
-  background-color: rgba(22, 24, 75, 0.72);
-  border: 0.175rem solid #59548e;
-  border-radius: 1.25rem;
-  padding: 1.5rem;
-  box-shadow: 0.25rem 0.25rem 0 #59548e;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.temaInlove .tarjetaProyecto {
-  background-color: rgba(243, 233, 221, 0.8);
-  border-color: #4c7f99;
-  color: #203461;
-  box-shadow: 0.25rem 0.25rem 0 #4c7f99;
-}
-
-.temaSour .tarjetaProyecto {
-  background-color: rgba(241, 229, 239, 0.8);
-  border-color: #003a95;
-  color: #141011;
-  box-shadow: 0.25rem 0.25rem 0 #003a95;
-}
-
-.etiquetaProyecto {
-  display: inline-block;
-  font-family: "Barlow", sans-serif;
-  font-size: 0.85rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05rem;
-  padding: 0.2rem 0.65rem;
-  border-radius: 0.5rem;
-  background-color: #940f26;
-  color: #f1e5ef;
-  border: 0.1rem solid #36070b;
-  margin-bottom: 0.5rem;
-}
-
-.temaInlove .etiquetaProyecto {
-  background-color: #fbb9a9;
-  color: #87321e;
-  border-color: #87321e;
-}
-
-.temaSour .etiquetaProyecto {
-  background-color: #a385cb;
-  color: #ffffff;
-  border-color: #6e2f76;
-}
-
-.tarjetaProyecto .tituloMain {
-  margin: 0.5rem 0 1rem 0;
-  text-align: left;
-}
-
-/* SECCIÓN NOTICIAS Y TARJETAS EDITORIALES */
-
-.seccionNoticias {
-  display: flex;
-  flex-direction: column;
-  gap: 1.75rem;
-  margin-top: 1.5rem;
-}
-
-.tarjetaNoticia {
-  background-color: rgba(243, 233, 221, 0.75);
-  border: 0.175rem solid #4c7f99;
-  border-radius: 1.25rem;
-  padding: 1.5rem;
-  box-shadow: 0.25rem 0.25rem 0 #4c7f99;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.temaInlove .tarjetaNoticia {
-  background-color: #f3e9dd;
-  border-color: #4c7f99;
-  color: #203461;
-}
-
-.temaGuts .tarjetaNoticia {
-  background-color: #16184b;
-  border-color: #59548e;
-  color: #e7f0f2;
-}
-
-.temaSour .tarjetaNoticia {
-  background-color: #f1e5ef;
-  border-color: #003a95;
-  color: #141011;
 }
 
 .etiquetaNoticia {
-  display: inline-block;
-  font-family: "Barlow", sans-serif;
-  font-size: 0.85rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05rem;
   padding: 0.2rem 0.6rem;
-  border-radius: 0.5rem;
   background-color: #fbb9a9;
   color: #87321e;
-  border: 0.1rem solid #87321e;
-  margin-bottom: 0.5rem;
+  border-color: #87321e;
 }
 
-.temaGuts .etiquetaNoticia {
-  background-color: #940f26;
-  color: #f1e5ef;
-  border-color: #36070b;
-}
-
+.temaSour .etiquetaProyecto,
 .temaSour .etiquetaNoticia {
   background-color: #a385cb;
   color: #ffffff;
   border-color: #6e2f76;
 }
 
+.temaGuts .etiquetaSeccion,
+.temaGuts .etiquetaInicio,
+.temaGuts .etiquetaHistoria,
+.temaGuts .etiquetaEstilo,
+.temaGuts .etiquetaPrensa,
+.temaGuts .etiquetaProyecto,
+.temaGuts .etiquetaNoticia {
+  background-color: #940f26;
+  color: #f1e5ef;
+  border-color: #36070b;
+}
+
+.temaInlove .etiquetaSeccion,
+.temaInlove .etiquetaInicio,
+.temaInlove .etiquetaHistoria,
+.temaInlove .etiquetaEstilo,
+.temaInlove .etiquetaPrensa,
+.temaInlove .etiquetaProyecto,
+.temaInlove .etiquetaNoticia {
+  background-color: #fbb9a9;
+  color: #87321e;
+  border-color: #87321e;
+}
+
+.tarjetaSeccion .tituloMain,
+.tarjetaInicio .tituloMain,
+.tarjetaHistoria .tituloMain,
+.tarjetaEstilo .tituloMain,
+.tarjetaPrensa .tituloMain,
+.tarjetaProyecto .tituloMain,
 .tarjetaNoticia .tituloMain {
   margin: 0.5rem 0 1rem 0;
   text-align: left;
