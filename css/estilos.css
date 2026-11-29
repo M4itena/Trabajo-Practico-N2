@@ -322,7 +322,6 @@ body {
 .imagenIzquierda {
   width: 100%;
   max-width: 18rem;
-  aspect-ratio: 3 / 4;
   margin: 0;
   flex-shrink: 0;
   position: relative;
@@ -332,7 +331,8 @@ body {
 .imagenIzquierda img {
   display: block;
   width: 100%;
-  height: 100%;
+  aspect-ratio: 3 / 4;
+  height: auto;
   object-fit: cover;
   object-position: center top;
   border-radius: 1rem;
@@ -372,11 +372,222 @@ body {
   border-radius: 1rem;
 }
 
+.epigrafeImagen {
+  margin-top: 0.5rem;
+  font-family: "Barlow", sans-serif;
+  font-size: 0.9rem;
+  font-style: italic;
+  text-align: center;
+  opacity: 0.85;
+}
+
 .separadorVioleta {
   border: 0;
   border-top: 0.2rem solid #491E70;
   margin: 1.75rem 0;
   opacity: 1;
+}
+
+/* SECCIÓN ESTILO Y TARJETAS */
+
+.seccionEstilo {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  margin-top: 1.5rem;
+}
+
+.tarjetaEstilo {
+  background-color: rgba(241, 229, 239, 0.82);
+  border: 0.175rem solid #6e2f76;
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  box-shadow: 0.25rem 0.25rem 0 #6e2f76;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.temaGuts .tarjetaEstilo {
+  background-color: rgba(22, 24, 75, 0.72);
+  border-color: #59548e;
+  color: #e7f0f2;
+  box-shadow: 0.25rem 0.25rem 0 #59548e;
+}
+
+.temaInlove .tarjetaEstilo {
+  background-color: rgba(243, 233, 221, 0.82);
+  border-color: #4c7f99;
+  color: #203461;
+  box-shadow: 0.25rem 0.25rem 0 #4c7f99;
+}
+
+.etiquetaEstilo {
+  display: inline-block;
+  font-family: "Barlow", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 0.5rem;
+  background-color: #a385cb;
+  color: #ffffff;
+  border: 0.1rem solid #6e2f76;
+  margin-bottom: 0.5rem;
+}
+
+.temaGuts .etiquetaEstilo {
+  background-color: #940f26;
+  color: #f1e5ef;
+  border-color: #36070b;
+}
+
+.temaInlove .etiquetaEstilo {
+  background-color: #fbb9a9;
+  color: #87321e;
+  border-color: #87321e;
+}
+
+.tarjetaEstilo .tituloMain {
+  margin: 0.5rem 0 1rem 0;
+  text-align: left;
+}
+
+/* SECCIÓN PROYECTOS Y TARJETAS */
+
+.seccionProyectos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.tarjetaProyecto {
+  background-color: rgba(22, 24, 75, 0.72);
+  border: 0.175rem solid #59548e;
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  box-shadow: 0.25rem 0.25rem 0 #59548e;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.temaInlove .tarjetaProyecto {
+  background-color: rgba(243, 233, 221, 0.8);
+  border-color: #4c7f99;
+  color: #203461;
+  box-shadow: 0.25rem 0.25rem 0 #4c7f99;
+}
+
+.temaSour .tarjetaProyecto {
+  background-color: rgba(241, 229, 239, 0.8);
+  border-color: #003a95;
+  color: #141011;
+  box-shadow: 0.25rem 0.25rem 0 #003a95;
+}
+
+.etiquetaProyecto {
+  display: inline-block;
+  font-family: "Barlow", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 0.5rem;
+  background-color: #940f26;
+  color: #f1e5ef;
+  border: 0.1rem solid #36070b;
+  margin-bottom: 0.5rem;
+}
+
+.temaInlove .etiquetaProyecto {
+  background-color: #fbb9a9;
+  color: #87321e;
+  border-color: #87321e;
+}
+
+.temaSour .etiquetaProyecto {
+  background-color: #a385cb;
+  color: #ffffff;
+  border-color: #6e2f76;
+}
+
+.tarjetaProyecto .tituloMain {
+  margin: 0.5rem 0 1rem 0;
+  text-align: left;
+}
+
+/* SECCIÓN NOTICIAS Y TARJETAS EDITORIALES */
+
+.seccionNoticias {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  margin-top: 1.5rem;
+}
+
+.tarjetaNoticia {
+  background-color: rgba(243, 233, 221, 0.75);
+  border: 0.175rem solid #4c7f99;
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  box-shadow: 0.25rem 0.25rem 0 #4c7f99;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.temaInlove .tarjetaNoticia {
+  background-color: #f3e9dd;
+  border-color: #4c7f99;
+  color: #203461;
+}
+
+.temaGuts .tarjetaNoticia {
+  background-color: #16184b;
+  border-color: #59548e;
+  color: #e7f0f2;
+}
+
+.temaSour .tarjetaNoticia {
+  background-color: #f1e5ef;
+  border-color: #003a95;
+  color: #141011;
+}
+
+.etiquetaNoticia {
+  display: inline-block;
+  font-family: "Barlow", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.5rem;
+  background-color: #fbb9a9;
+  color: #87321e;
+  border: 0.1rem solid #87321e;
+  margin-bottom: 0.5rem;
+}
+
+.temaGuts .etiquetaNoticia {
+  background-color: #940f26;
+  color: #f1e5ef;
+  border-color: #36070b;
+}
+
+.temaSour .etiquetaNoticia {
+  background-color: #a385cb;
+  color: #ffffff;
+  border-color: #6e2f76;
+}
+
+.tarjetaNoticia .tituloMain {
+  margin: 0.5rem 0 1rem 0;
+  text-align: left;
 }
 
 /* TEXTO */
