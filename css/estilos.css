@@ -82,8 +82,12 @@ body {
 .temaGuts #listaFavoritos .botonQuitarFavorito,
 .temaGuts .botonEstrella {
   background-color: #940f26;
-  color: #141011;
+  color: #f1e5ef;
   border-color: #36070b;
+}
+
+.temaGuts .separadorVioleta {
+  border-top-color: #a385cb;
 }
 
 .temaGuts .navbar,
@@ -260,13 +264,13 @@ body {
   border-radius: 50%;
 }
 
-.fotoarticulo {
+.imagencentro {
   margin: 1.25rem auto;
   max-width: 38rem;
   text-align: center;
 }
 
-.fotoarticulo img {
+.imagencentro img {
   display: block;
   width: 100%;
   max-width: 100%;
@@ -284,14 +288,14 @@ body {
   width: 100%;
 }
 
-.bloqueImagenDerecha .fotoarticulo {
+.bloqueImagenDerecha .imagencentro {
   width: 100%;
   max-width: 46rem;
   margin: 0 auto;
   text-align: center;
 }
 
-.bloqueImagenDerecha .fotoarticulo img {
+.bloqueImagenDerecha .imagencentro img {
   display: block;
   width: 100%;
   max-width: 100%;
@@ -315,21 +319,22 @@ body {
   max-width: 100%;
 }
 
-.fotoCuadrada {
+.imagenIzquierda {
   width: 100%;
   max-width: 18rem;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 3 / 4;
   margin: 0;
   flex-shrink: 0;
   position: relative;
   z-index: 1;
 }
 
-.fotoCuadrada img {
+.imagenIzquierda img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center top;
   border-radius: 1rem;
 }
 
@@ -352,14 +357,14 @@ body {
   margin-bottom: 0;
 }
 
-.fotoAlbumDerecha {
+.imagenDerecha {
   width: 100%;
   max-width: 22rem;
   margin: 0;
   flex-shrink: 0;
 }
 
-.fotoAlbumDerecha img {
+.imagenDerecha img {
   display: block;
   width: 100%;
   height: auto;
@@ -740,12 +745,12 @@ header .navbar,
     gap: 2rem;
   }
 
-  .fotoCuadrada {
+  .imagenIzquierda {
     width: 18rem;
     max-width: 18rem;
   }
 
-  .fotoAlbumDerecha {
+  .imagenDerecha {
     width: 21rem;
     max-width: 21rem;
   }
