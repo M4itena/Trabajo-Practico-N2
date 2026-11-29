@@ -20,9 +20,10 @@ body {
   align-items: center;
 }
 
-.centrado{
+.centrado {
   text-align: center;
 }
+
 /* TEMAS PERSONALIZADOS */
 /* TEMA SOUR */
 .temaSour #contenedor,
@@ -617,6 +618,11 @@ p.introduccion {
   opacity: 0.85;
 }
 
+h2.introduccion.tituloVioleta,
+p.introduccion.tituloVioleta {
+  color: #491E70;
+}
+
 main p {
   color: #12051f;
 }
@@ -665,17 +671,39 @@ main p {
   text-align: center;
 }
 
-/* FORMULARIO */
+/* FORMULARIO Y CONTACTO */
+
+.listaBeneficios {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.6rem 1.5rem;
+  width: 100%;
+  margin: 0.75rem 0 0 0;
+  padding-left: 1.25rem;
+}
 
 .formulario {
   justify-content: center;
   align-items: center;
   text-align: center;
-  margin-top: 1rem;
-  padding: 1rem;
+  margin-top: 1.75rem;
+  padding: 1.5rem;
   background-color: rgba(223, 206, 245, 0.568);
-  border-color: #4c4781;
+  border: 0.175rem solid #491E70;
+  box-shadow: 0.25rem 0.25rem 0 #491E70;
   border-radius: 1rem;
+}
+
+.formulario .tituloMain {
+  margin-top: 0;
+}
+
+.formulario fieldset legend {
+  font-family: "Rokkitt", Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #491E70;
+  margin-bottom: 0.75rem;
 }
 
 .formulario form {
@@ -698,17 +726,38 @@ main p {
   display: block;
   width: 100%;
   margin: 0.3rem 0 1rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.65rem;
 }
 
-input{
-  color:#F6F1E9;
-  background-color:#491E70;
+#nombre:focus,
+#email:focus {
+  outline: none;
+  border-color: #8F69D6;
+  box-shadow: 0 0 0 0.2rem rgba(143, 105, 214, 0.3);
 }
+
+input {
+  color: #F6F1E9;
+  background-color: #491E70;
+}
+
 .opcionFormulario {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  margin-bottom: 0.65rem;
   text-align: left;
+}
+
+.opcionFormulario input[type="checkbox"] {
+  flex-shrink: 0;
+  accent-color: #491E70;
+  cursor: pointer;
+}
+
+.opcionFormulario label {
+  cursor: pointer;
 }
 
 .accionesFormulario {
@@ -937,6 +986,10 @@ header .navbar,
   #listaFavoritos {
     flex-direction: row;
     flex-wrap: wrap;
+  }
+
+  .listaBeneficios {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .bloqueBiografia,

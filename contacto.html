@@ -27,7 +27,7 @@
         <header class="encabezado">
             <div class="columna">
                 <h1>Mundo Livie</h1>
-                <P>¡Toda la información sobre tu artista favorito/a en un solo lugar!</P>
+                <p>¡Toda la información sobre tu artista favorito/a en un solo lugar!</p>
 
                 <!--FAVORITOS-->
 
@@ -121,26 +121,31 @@
 
         <main class="contenidoPrincipal">
             <button id="botonFavorito" class="botonEstrella" type="button" title="Agregar a favoritos">☆</button>
-            <h2 class="introduccion">¿Querés estar al día con nuestras publicaciones?</h2>
-            <p class="introduccion">Suscribite a nuestro newsletter y no te pierdas nada ¡Unite a los más de 5,000 miembros que ya están al tanto de las últimas novedades!</p>
+            <h2 class="introduccion tituloVioleta">¿Querés estar al día con nuestras publicaciones?</h2>
+            <p class="introduccion tituloVioleta">Suscribite a nuestro newsletter y no te pierdas nada. ¡Unite a los más
+                de
+                <strong>5,000 miembros</strong> que ya están al tanto de las últimas novedades!</p>
 
-            <!--SECCION-->
+            <!--SECCION MEMBRESÍA-->
 
-            <section class="introduccion">
-                <article>
-                    <h2>Qué ofrece nuestra membresía?</h2>
-                    <p>¡Bienvenidx a la pagian de contacto! Aqui puedes suscribirte a nuestro <strong>Newsletter</strong> donde recibiras mails con lo ultimo de Olivia. Dentro de nuestro Newsletter se encuentra el siguiente contenido:</p>
-                    <ul>
-                        <li>Recibe las ultimas noticias sobre nuevos <strong>lanzamientos musicales</strong>.</li>
-                        <li>Fechas de los proximos shows de <strong>Unravel Tour</strong>.</li>
+            <section class="seccionTarjetas">
+                <article class="tarjetaSeccion">
+                    <span class="etiquetaSeccion">Comunidad · Newsletter</span>
+                    <h3 class="tituloMain">¿Qué ofrece nuestra membresía?</h3>
+                    <p>¡Bienvenidx a la página de contacto! Acá podés suscribirte a nuestro <strong>Newsletter</strong>
+                        donde recibirás mails con lo último de Olivia. Dentro de nuestro newsletter se encuentra el
+                        siguiente contenido:</p>
+                    <ul class="listaBeneficios">
+                        <li>Las últimas noticias sobre nuevos <strong>lanzamientos musicales</strong>.</li>
+                        <li>Fechas de los próximos shows del <em>Unraveled Tour</em>.</li>
                         <li>Lanzamientos de nuevo <strong>merch</strong>.</li>
-                        <li>Un adelanto <strong>exlusivo</strong> sobre nuestros nuevos articulos.</li>
+                        <li>Un adelanto <strong>exclusivo</strong> sobre nuestros nuevos artículos.</li>
                         <li>Contenido detrás de escena de videoclips, sesiones de <strong>fotos y grabaciones</strong>.</li>
                         <li><strong>Descuentos y promociones</strong> especiales para suscriptores.</li>
                         <li><strong>Sorteos exclusivos y oportunidades</strong> para ganar premios.</li>
                         <li>Playlists y recomendaciones musicales de Olivia.</li>
                         <li><strong>Curiosidades, entrevistas y novedades</strong> sobre sus próximos proyectos.</li>
-                        <li>Te enviarios las <strong>proximas actualizaciones</strong> que recibira la pagina.</li>
+                        <li>Avisos de las <strong>próximas actualizaciones</strong> que recibirá la página.</li>
                     </ul>
                 </article>
             </section>
@@ -154,7 +159,7 @@
                     <fieldset>
                         <legend>Tus datos</legend>
                         <label for="nombre">Nombre (opcional)</label>
-                        <input type="text" id="nombre" name="nombre" placeholder="escribe tu nombre">
+                        <input type="text" id="nombre" name="nombre" placeholder="Escribí tu nombre">
 
                         <label for="email">Correo electrónico</label>
                         <input type="email" id="email" name="email" placeholder="tuNombre@ejemplo.com" required>
@@ -171,19 +176,22 @@
                         </div>
                         <div class="opcionFormulario">
                             <input type="checkbox" id="fechasMerch" name="fechasMerch" value="fechasMerch">
-                            <label for="fechasMerch">Fechas del Tour y nuevo lanzamientos de merch.</label>
+                            <label for="fechasMerch">Fechas del Tour y nuevos lanzamientos de merch.</label>
                         </div>
                         <div class="opcionFormulario">
                             <input type="checkbox" id="sorteos" name="sorteos" value="sorteos">
-                            <label for="sorteos">Sorteos, playlists y curiosidades de las entrevistas exclusivos para los miembros del Newsletter.</label>
+                            <label for="sorteos">Sorteos, playlists y curiosidades exclusivas para miembros del
+                                newsletter.</label>
                         </div>
                     </fieldset>
                     <fieldset class="separadorFieldset">
                         <legend>Consentimiento</legend>
-                        <p>Al enviar este formulario, acepto recibir novedades y publicaciones de Mundo Livie a mi
-                            correo electrónico. Entiendo que puedo darme de baja en cualquier momento.</p>
-                        <input type="checkbox" id="consentimiento" name="consentimiento" value="acepto" required>
-                        <label for="consentimiento">Acepto recibir novedades por correo electrónico</label>
+                        <p>Al enviar este formulario, acepto recibir novedades y publicaciones de <strong>Mundo Livie</strong>
+                            a mi correo electrónico. Entiendo que puedo darme de baja en cualquier momento.</p>
+                        <div class="opcionFormulario">
+                            <input type="checkbox" id="consentimiento" name="consentimiento" value="acepto" required>
+                            <label for="consentimiento">Acepto recibir novedades por correo electrónico</label>
+                        </div>
                     </fieldset>
                     <div class="accionesFormulario">
                         <button type="submit">Suscribirme</button>
@@ -195,7 +203,6 @@
             <!--FOOTER-->
 
             <footer class="piePagina">
-
                 <div class="redesSociales">
                     <i class="bi bi-twitter-x"></i>
                     <i class="bi bi-instagram"></i>
@@ -207,7 +214,6 @@
                 </address>
             </footer>
         </main>
-    </div>
     </div>
     <script src="js/script.js"></script>
 </body>
