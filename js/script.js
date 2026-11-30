@@ -141,3 +141,48 @@ if (formulario) {
         avisoErrores.hidden = true;
     });
 }
+//GALERIA INTERACTIVA
+lightGallery(document.getElementById('animated-thumbnails-gallery'), {
+    plugins: [lgThumbnail, lgZoom],
+
+    speed: 500,
+
+    thumbnail: {
+        animateThumb: true,
+        showThumbByDefault: true,
+        thumbWidth: 100,
+        thumbHeight: '80px',
+        thumbMargin: 5
+    }
+});
+const galeria = document.getElementById('animated-thumbnails-gallery');
+
+lightGallery(galeria, {
+    plugins: [lgThumbnail, lgZoom],
+
+    speed: 500,
+
+    // Flechas de navegación
+    controls: true,
+    loop: true,
+
+    // Miniaturas animadas
+    thumbnail: true,
+    animateThumb: true,
+    showThumbByDefault: true,
+    thumbWidth: 100,
+    thumbHeight: '80px',
+    thumbMargin: 5,
+
+    // Navegación táctil
+    enableSwipe: true,
+    enableDrag: true,
+
+    // Configuración para celulares
+    mobileSettings: {
+        controls: true,
+        showCloseIcon: true,
+        download: false,
+        showGestureButtons: false
+    }
+});

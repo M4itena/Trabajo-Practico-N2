@@ -1072,10 +1072,37 @@ header .navbar,
   display: block;
   margin-bottom: 0.25rem;
 }
+/*Galeria*/
+#animated-thumbnails-gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
 
 /* ==========================================================================
    MEDIA QUERIES: DISEÑO RESPONSIVO
    ========================================================================== */
+=======
+#animated-thumbnails-gallery a {
+    width: 200px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 1rem;
+}
+
+#animated-thumbnails-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#animated-thumbnails-gallery img:hover {
+    transform: scale(1.05);
+}
+/* DISEÑO RESPONSIVO */
 
 /* --- TABLET / PANTALLAS MEDIANAS (desde 768px / 48rem) --- */
 @media (min-width: 48rem) {
