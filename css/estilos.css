@@ -2,33 +2,43 @@
   box-sizing: border-box;
 }
 
+/* Estructura principal del documento y tipografía base */
 body {
   display: flex;
   font-family: "Courier Prime", monospace;
 }
 
+/* Contenedor principal que envuelve toda la página */
 #contenedor {
   width: 100%;
   margin: 0 auto;
   background-color: #F6F1E9;
   color: blueviolet;
 }
-#contenedor p{
+
+/* Separación general de los párrafos dentro del contenedor */
+#contenedor p {
   margin: 3%;
 }
 
+/* Utilidad para alinear elementos en fila y centrados verticalmente */
 .columnas {
   display: flex;
   text-align: left;
   align-items: center;
 }
 
+/* Utilidad para centrar texto horizontalmente */
 .centrado {
   text-align: center;
 }
 
-/* TEMAS PERSONALIZADOS */
-/* TEMA SOUR */
+/* ==========================================================================
+   TEMAS PERSONALIZADOS (SOUR, GUTS E INLOVE)
+   Cambian colores de fondo, textos, bordes y botones según el tema activo
+   ========================================================================== */
+
+/* --- TEMA SOUR --- */
 .temaSour #contenedor,
 .temaSour #listaFavoritos,
 .temaSour .favoritos,
@@ -68,7 +78,7 @@ body {
   text-shadow: none;
 }
 
-/* TEMA GUTS */
+/* --- TEMA GUTS --- */
 .temaGuts #contenedor,
 .temaGuts #listaFavoritos,
 .temaGuts .favoritos,
@@ -129,7 +139,7 @@ body {
   color: #e7f0f2;
 }
 
-/* TEMA INLOVE */
+/* --- TEMA INLOVE --- */
 .temaInlove #contenedor,
 .temaInlove #listaFavoritos,
 .temaInlove .favoritos,
@@ -198,8 +208,11 @@ body {
   text-shadow: none;
 }
 
-/* ENCABEZADO Y PIE DE PÁGINA */
+/* ==========================================================================
+   ENCABEZADO Y PIE DE PÁGINA
+   ========================================================================== */
 
+/* Colores y espaciado base compartidos entre header y footer */
 .encabezado,
 .piePagina {
   padding: 1rem;
@@ -208,6 +221,7 @@ body {
   color: #491E70;
 }
 
+/* Distribución vertical centrada del encabezado en móvil */
 .encabezado {
   display: flex;
   flex-direction: column;
@@ -215,14 +229,17 @@ body {
   justify-content: center;
 }
 
+/* Tamaño del título principal del sitio */
 .encabezado h1 {
   font-size: 3rem;
 }
 
+/* Columna izquierda del encabezado (título, bajada y favoritos) */
 .columna {
   width: 100%;
 }
 
+/* Espaciado y tamaño tipográfico del pie de página */
 .piePagina {
   margin-top: 1rem;
   padding: 2rem;
@@ -233,6 +250,7 @@ body {
   text-align: center;
 }
 
+/* Enlaces de contacto y redes en el footer */
 .piePagina address a,
 .piePagina .redesSociales a {
   color: #491E70;
@@ -251,6 +269,7 @@ body {
   text-decoration: underline;
 }
 
+/* Fila centrada de íconos de redes sociales */
 .piePagina .redesSociales {
   height: 550%;
   display: flex;
@@ -270,8 +289,11 @@ body {
   width: 100%;
 }
 
-/* IMAGENES */
+/* ==========================================================================
+   IMÁGENES Y BLOQUES MULTIMEDIA
+   ========================================================================== */
 
+/* Imágenes circulares pequeñas (íconos o avatares) */
 .imagenIcon {
   aspect-ratio: 1 / 1;
   border-radius: 50%;
@@ -282,6 +304,7 @@ body {
   justify-content: center;
 }
 
+/* Contenedor de imagen centrada */
 .imagencentro {
   margin: 1.25rem auto;
   max-width: 38rem;
@@ -297,6 +320,7 @@ body {
   border-radius: 1rem;
 }
 
+/* Bloque que agrupa una imagen centrada/amplia con su botón debajo a la derecha */
 .bloqueImagenDerecha {
   display: flex;
   flex-direction: column;
@@ -326,6 +350,7 @@ body {
   align-self: flex-end;
 }
 
+/* Contenedores flexibles para acompañar texto con imágenes */
 .bloqueBiografia,
 .bloqueAlbumDerecha {
   display: flex;
@@ -337,6 +362,7 @@ body {
   max-width: 100%;
 }
 
+/* Contenedores de imagen lateral con tamaño unificado */
 .imagenIzquierda,
 .imagenDerecha {
   width: 100%;
@@ -345,6 +371,7 @@ body {
   flex-shrink: 0;
 }
 
+/* imágenes dentro de los contenedores laterales */
 .imagenIzquierda img,
 .imagenDerecha img {
   display: block;
@@ -354,6 +381,7 @@ body {
   border-radius: 1rem;
 }
 
+/* Columnas de texto junto a las imágenes */
 .textoBiografia,
 .textoAlbum {
   flex: 1;
@@ -373,6 +401,7 @@ body {
   margin-bottom: 0;
 }
 
+/* Epígrafe o pie de foto debajo de las imágenes */
 .epigrafeImagen {
   margin-top: 0.5rem;
   font-family: "Barlow", sans-serif;
@@ -382,6 +411,7 @@ body {
   opacity: 0.85;
 }
 
+/* Línea divisoria horizontal violeta */
 .separadorVioleta {
   border: 0;
   border-top: 0.2rem solid #491E70;
@@ -389,8 +419,11 @@ body {
   opacity: 1;
 }
 
-/* SECCIONES Y TARJETAS COMPARTIDAS */
+/* ==========================================================================
+   SECCIONES Y TARJETAS COMPARTIDAS ENTRE PÁGINAS
+   ========================================================================== */
 
+/* Contenedor en columna de las tarjetas de cada sección */
 .seccionTarjetas,
 .seccionInicio,
 .seccionHistoria,
@@ -408,6 +441,7 @@ body {
   gap: 0.5rem;
 }
 
+/* Estilo base de tarjeta con borde y sombra sólida desplazada */
 .tarjetaSeccion,
 .tarjetaInicio,
 .tarjetaHistoria,
@@ -425,6 +459,7 @@ body {
   align-items: flex-start;
 }
 
+/* Variantes de color para tarjetas de proyectos y noticias */
 .tarjetaProyecto {
   background-color: rgba(22, 24, 75, 0.72);
   border-color: #59548e;
@@ -438,6 +473,7 @@ body {
   box-shadow: 0.25rem 0.25rem 0 #4c7f99;
 }
 
+/* Ajustes de tarjetas según el tema activo */
 .temaSour .tarjetaProyecto,
 .temaSour .tarjetaNoticia {
   background-color: rgba(241, 229, 239, 0.8);
@@ -487,6 +523,7 @@ body {
   background-color: #f3e9dd;
 }
 
+/* Etiquetas superiores de categoría o época en cada tarjeta */
 .etiquetaSeccion,
 .etiquetaInicio,
 .etiquetaHistoria,
@@ -552,6 +589,7 @@ body {
   border-color: #87321e;
 }
 
+/* Alineación del título principal cuando va dentro de una tarjeta */
 .tarjetaSeccion .tituloMain,
 .tarjetaInicio .tituloMain,
 .tarjetaHistoria .tituloMain,
@@ -563,8 +601,11 @@ body {
   text-align: left;
 }
 
-/* TEXTO */
+/* ==========================================================================
+   TIPOGRAFÍA Y CONTENIDO PRINCIPAL
+   ========================================================================== */
 
+/* Títulos destacados estilo cartel con borde y sombra */
 .tituloMain {
   font-family: "Rokkitt", Georgia, serif;
   font-size: 1.85rem;
@@ -584,6 +625,7 @@ body {
   box-shadow: 0.275rem 0.275rem 0 #491E70;
 }
 
+/* Encabezados y bajadas introductorias de sección */
 h2.introduccion {
   font-family: "Rokkitt", Georgia, serif;
   font-size: 2.6rem;
@@ -609,6 +651,7 @@ p.introduccion.tituloVioleta {
   color: #491E70;
 }
 
+/* Color base de párrafos en el contenido principal */
 main p {
   color: #12051f;
 }
@@ -617,6 +660,7 @@ main p {
   color: #e7f0f2;
 }
 
+/* Marco exterior del área principal */
 .contenidoPrincipal {
   margin-top: 1rem;
   padding: 1rem;
@@ -628,6 +672,7 @@ main p {
   margin-top: 1rem;
 }
 
+/* Enlace de membresía dentro de la bienvenida */
 #membresia a {
   text-decoration: none;
   color: #491E70;
@@ -638,7 +683,9 @@ main p {
   text-decoration: underline;
 }
 
-/* VIDEO */
+/* ==========================================================================
+   VIDEO INCRUSTADO
+   ========================================================================== */
 
 .video {
   display: flex;
@@ -657,8 +704,11 @@ main p {
   text-align: center;
 }
 
-/* FORMULARIO Y CONTACTO */
+/* ==========================================================================
+   FORMULARIO Y CONTACTO
+   ========================================================================== */
 
+/* Lista de beneficios en la sección de membresía/contacto */
 .listaBeneficios {
   display: grid;
   grid-template-columns: 1fr;
@@ -668,6 +718,7 @@ main p {
   padding-left: 1.25rem;
 }
 
+/* Caja contenedora del formulario */
 .formulario {
   justify-content: center;
   align-items: center;
@@ -702,11 +753,13 @@ main p {
   width: 100%;
 }
 
+/* Separador visual entre grupos de campos */
 .formulario form .separadorFieldset {
   padding-top: 1rem;
   border-top: 0.1rem solid #4c4781;
 }
 
+/* Campos de nombre y correo electrónico */
 #nombre,
 #email {
   display: block;
@@ -728,6 +781,7 @@ input {
   background-color: #491E70;
 }
 
+/* Checkboxes u opciones de formulario */
 .opcionFormulario {
   display: flex;
   align-items: center;
@@ -746,6 +800,7 @@ input {
   cursor: pointer;
 }
 
+/* Botones de envío o limpieza del formulario */
 .accionesFormulario {
   display: flex;
   flex-direction: column;
@@ -761,8 +816,11 @@ input {
   font-size: 1rem;
 }
 
-/* FAVORITOS */
+/* ==========================================================================
+   SISTEMA DE FAVORITOS
+   ========================================================================== */
 
+/* Caja que muestra las páginas guardadas como favoritas */
 .favoritos {
   margin: 1rem;
   padding: 1rem;
@@ -787,6 +845,7 @@ input {
   color: #491E70;
 }
 
+/* Botón para quitar una página de favoritos */
 .botonQuitarFavorito {
   margin-left: 0.5rem;
   padding: 0.3rem 0.6rem;
@@ -801,8 +860,11 @@ input {
   color: #F6F1E9;
 }
 
-/* BOTONES MAIN */
+/* ==========================================================================
+   BOTONES EN EL CONTENIDO PRINCIPAL
+   ========================================================================== */
 
+/* Estilo general de botones dentro de main */
 main button {
   padding: 0.5rem;
   border: 0.2rem solid #701e5b;
@@ -827,6 +889,7 @@ main #botonVerMas a:hover {
   margin-bottom: 1rem;
 }
 
+/* Botón circular de estrella para marcar o quitar favorito */
 main button.botonEstrella {
   width: 2.75rem;
   height: 2.75rem;
@@ -843,8 +906,11 @@ main button.botonEstrella:hover {
   border-color: rgb(202, 178, 72);
 }
 
-/* NAVEGADOR */
+/* ==========================================================================
+   NAVEGACIÓN Y MENÚ RESPONSIVO
+   ========================================================================== */
 
+/* Barra de navegación principal */
 .navbar {
   padding: 1rem;
   background-color: #F6F1E9;
@@ -855,6 +921,7 @@ main button.botonEstrella:hover {
   width: 100%;
 }
 
+/* Enlaces del menú y estado activo/hover */
 #navegador .nav-link {
   color: #8F69D6;
   font-size: 1.1rem;
@@ -871,8 +938,7 @@ main button.botonEstrella:hover {
   background-color: #491E70;
 }
 
-/* NAVEGACIÓN RESPONSIVA */
-
+/* Reglas auxiliares para panel lateral y distribución */
 #panelLateral,
 #distribucionPagina aside {
   display: none;
@@ -887,6 +953,7 @@ main button.botonEstrella:hover {
   width: 100%;
 }
 
+/* Botón hamburguesa visible en pantallas chicas para abrir/cerrar menú */
 #botonLateral {
   display: inline-flex;
   align-items: center;
@@ -904,6 +971,7 @@ main button.botonEstrella:hover {
   background-color: #8F69D6;
 }
 
+/* Oculto por defecto en móvil hasta que JS agregue la clase .menuAbierto */
 .encabezado .navbar {
   display: none;
 }
@@ -936,6 +1004,7 @@ header .navbar,
   width: auto;
 }
 
+/* Grupos temáticos dentro de la navegación */
 .grupoNav {
   display: block;
   padding: 0.5rem 0.75rem;
@@ -966,18 +1035,24 @@ header .navbar,
   margin-bottom: 0.25rem;
 }
 
-/* DISEÑO RESPONSIVO */
+/* ==========================================================================
+   MEDIA QUERIES: DISEÑO RESPONSIVO
+   ========================================================================== */
 
+/* --- TABLET / PANTALLAS MEDIANAS (desde 768px / 48rem) --- */
 @media (min-width: 48rem) {
+  /* Lista de favoritos en fila flexible */
   #listaFavoritos {
     flex-direction: row;
     flex-wrap: wrap;
   }
 
+  /* Beneficios en dos columnas */
   .listaBeneficios {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  /* Texto e imagen uno al lado del otro */
   .bloqueBiografia,
   .bloqueAlbumDerecha {
     flex-direction: row;
@@ -985,6 +1060,7 @@ header .navbar,
     gap: 2rem;
   }
 
+  /* Ancho unificado para las imágenes laterales en pantallas medianas */
   .imagenIzquierda,
   .imagenDerecha {
     width: 21rem;
@@ -992,7 +1068,9 @@ header .navbar,
   }
 }
 
+/* --- ESCRITORIO / PANTALLAS GRANDES (desde 960px / 60rem) --- */
 @media (min-width: 60rem) {
+  /* Encabezado en dos columnas: columna izquierda y menú a la derecha */
   .encabezado {
     flex-direction: row;
     align-items: flex-start;
@@ -1020,6 +1098,7 @@ header .navbar,
     font-size: 1.2rem;
   }
 
+  /* Menú siempre visible en escritorio y botón hamburguesa oculto */
   .encabezado .navbar {
     display: block;
     width: 58%;
@@ -1050,6 +1129,7 @@ header .navbar,
     display: block;
   }
 
+  /* Fieldsets del formulario distribuidos en tres columnas */
   .formulario form {
     flex-direction: row;
     flex-wrap: wrap;
@@ -1069,6 +1149,7 @@ header .navbar,
     border-left: 0.1rem solid #4c4781;
   }
 
+  /* Botones de acción del formulario en fila */
   .accionesFormulario {
     flex-direction: row;
     justify-content: center;
