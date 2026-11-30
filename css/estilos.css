@@ -337,22 +337,20 @@ body {
   max-width: 100%;
 }
 
-.imagenIzquierda {
+.imagenIzquierda,
+.imagenDerecha {
   width: 100%;
-  max-width: 18rem;
+  max-width: 22rem;
   margin: 0;
   flex-shrink: 0;
-  position: relative;
-  z-index: 1;
 }
 
-.imagenIzquierda img {
+.imagenIzquierda img,
+.imagenDerecha img {
   display: block;
   width: 100%;
-  aspect-ratio: 3 / 4;
   height: auto;
   object-fit: cover;
-  object-position: center top;
   border-radius: 1rem;
 }
 
@@ -373,21 +371,6 @@ body {
 
 .textoAlbum p:last-child {
   margin-bottom: 0;
-}
-
-.imagenDerecha {
-  width: 100%;
-  max-width: 22rem;
-  margin: 0;
-  flex-shrink: 0;
-}
-
-.imagenDerecha img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-  border-radius: 1rem;
 }
 
 .epigrafeImagen {
@@ -1002,11 +985,7 @@ header .navbar,
     gap: 2rem;
   }
 
-  .imagenIzquierda {
-    width: 18rem;
-    max-width: 18rem;
-  }
-
+  .imagenIzquierda,
   .imagenDerecha {
     width: 21rem;
     max-width: 21rem;
