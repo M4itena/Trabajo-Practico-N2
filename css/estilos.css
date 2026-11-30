@@ -21,11 +21,26 @@ body {
   margin: 3%;
 }
 
-/* Utilidad para alinear elementos en fila y centrados verticalmente */
+/* Perfiles apilados en móvil */
 .columnas {
   display: flex;
+  flex-direction: column;
   text-align: left;
-  align-items: center;
+  align-items: stretch;
+  gap: 1rem;
+}
+
+.columnas article {
+  width: 100%;
+  margin: 0;
+}
+
+.columnas .imagenIcon {
+  display: block;
+  width: 60%;
+  height: auto;
+  margin: 0 auto;
+  object-fit: cover;
 }
 
 /* Utilidad para centrar texto horizontalmente */
@@ -691,10 +706,14 @@ main p {
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: 100%;
 }
 
 .video iframe {
   display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
   margin: 0 auto;
   border-radius: 1rem;
 }
@@ -704,10 +723,7 @@ main p {
   text-align: center;
 }
 
-/* ==========================================================================
-   FORMULARIO Y CONTACTO
-   ========================================================================== */
-
+/* FORMULARIO Y CONTACTO */
 /* Lista de beneficios en la sección de membresía/contacto */
 .listaBeneficios {
   display: grid;
@@ -774,6 +790,28 @@ main p {
   outline: none;
   border-color: #8F69D6;
   box-shadow: 0 0 0 0.2rem rgba(143, 105, 214, 0.3);
+}
+
+.formulario input:required {
+  border: 0.125rem solid #491E70;
+}
+
+.formulario #email:required:valid,
+.formulario #consentimiento:required:valid {
+  border-color: #237a3b;
+}
+
+.formulario #email:required:invalid,
+.formulario #consentimiento:required:invalid {
+  border-color: #b00020;
+}
+
+.avisoErrores {
+  padding: 0.75rem;
+  border: 0.125rem solid #b00020;
+  border-radius: 0.5rem;
+  background-color: #fff0f0;
+  color: #8b0018;
 }
 
 input {
@@ -1070,6 +1108,23 @@ header .navbar,
 
 /* --- ESCRITORIO / PANTALLAS GRANDES (desde 960px / 60rem) --- */
 @media (min-width: 60rem) {
+  .video iframe {
+    width: 80%;
+  }
+
+  .columnas {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .columnas article {
+    width: 30%;
+  }
+
+  .columnas .imagenIcon {
+    width: 80%;
+  }
+
   /* Encabezado en dos columnas: columna izquierda y menú a la derecha */
   .encabezado {
     flex-direction: row;

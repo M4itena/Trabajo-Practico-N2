@@ -103,3 +103,41 @@ if (enlaceActual && listaFavoritos && mensajeVacio && botonFavorito) {
 
     actualizarFavoritos();
 }
+
+// VALIDACIÓN DEL FORMULARIO
+
+const formulario = document.querySelector(".formulario form");
+
+if (formulario) {
+    const campoNombre = formulario.querySelector("#nombre");
+    const avisoErrores = formulario.querySelector(".avisoErrores");
+
+    formulario.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const nombre = campoNombre.value.trim();
+        //expresiones regulares
+        const nombreValido = /^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+(?:[ '’-][A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)*$/.test(nombre);
+
+        if (nombre.length > 0 && !nombreValido) {
+            avisoErrores.textContent =
+                "El nombre solo puede contener letras, espacios, guiones o apóstrofes.";
+            avisoErrores.hidden = false;
+            return;
+        }
+
+        if (nombre.length > 0 && nombre.length < 2) {
+            avisoErrores.textContent =
+                "El nombre debe tener al menos 2 caracteres.";
+            avisoErrores.hidden = false;
+            return;
+        }
+
+        avisoErrores.textContent = "";
+        avisoErrores.hidden = true;
+    });
+
+    formulario.addEventListener("reset", () => {
+        avisoErrores.textContent = "";
+        avisoErrores.hidden = true;
+    });
+}

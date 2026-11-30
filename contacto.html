@@ -150,14 +150,14 @@
                 <section class="formulario">
                     <h3 class="tituloMain">¿Te interesa? Suscribite a nuestro newsletter</h3>
                     <p>Dejanos tus datos y elegí qué novedades querés recibir. Podés darte de baja cuando quieras.</p>
-                    <form action="#" method="post">
+                    <form action="#" method="get">
                         <fieldset>
                             <legend>Tus datos</legend>
                             <label for="nombre">Nombre (opcional)</label>
-                            <input type="text" id="nombre" name="nombre" placeholder="escribe tu nombre">
+                            <input type="text" id="nombre" name="nombre" placeholder="escribe tu nombre" maxlength="40">
 
                             <label for="email">Correo electrónico</label>
-                            <input type="email" id="email" name="email" placeholder="tuNombre@ejemplo.com" required>
+                            <input type="email" id="email" name="email" placeholder="tuNombre@ejemplo.com" required maxlength="254">
                         </fieldset>
                         <fieldset class="separadorFieldset">
                             <legend>¿Qué contenido querés recibir?</legend>
@@ -185,6 +185,7 @@
                             <input type="checkbox" id="consentimiento" name="consentimiento" value="acepto" required>
                             <label for="consentimiento">Acepto recibir novedades por correo electrónico</label>
                         </fieldset>
+                        <div class="avisoErrores" hidden></div>
                         <div class="accionesFormulario">
                             <button type="submit">Suscribirme</button>
                             <button type="reset">Reiniciar</button>
