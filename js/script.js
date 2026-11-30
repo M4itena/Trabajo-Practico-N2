@@ -165,6 +165,8 @@ lightGallery(galeria, {
     // Flechas de navegación
     controls: true,
     loop: true,
+    enableSwipe: true,
+    enableDrag: true,
 
     // Miniaturas animadas
     thumbnail: true,
